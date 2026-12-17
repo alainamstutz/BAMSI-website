@@ -70,12 +70,12 @@ TITLE = "BAMSI – BAloxavir Meta-analysis in Severe Influenza"
 for name, p in PALETTES.items():
     m = mark(p["ring"], p["plot"], p["diamond"], p["null"])
     # full lockup: mark + wordmark + tagline
-    full_w = max(word_end, tag_end) + 6
+    full_w = max(word_end, tag_end) + 14
     body = m + f'\n<path fill="{p["word"]}" d="{word_d}"/>\n<path fill="{p["tag"]}" d="{tag_d}"/>'
     open(f"{OUT}/bamsi_logo_{name}.svg", "w").write(svg(full_w, 120, body, TITLE))
     # compact lockup (navbar): mark + wordmark only
     body = m + f'\n<path fill="{p["word"]}" d="{text_path(BOLD, "BAMSI", 136, 81, 60, 5)[0]}"/>'
-    open(f"{OUT}/bamsi_logo_compact_{name}.svg", "w").write(svg(word_end + 6, 120, body, "BAMSI"))
+    open(f"{OUT}/bamsi_logo_compact_{name}.svg", "w").write(svg(word_end + 14, 120, body, "BAMSI"))
     # icon only
     open(f"{OUT}/bamsi_icon_{name}.svg", "w").write(svg(120, 120, m, "BAMSI"))
 
