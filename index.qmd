@@ -1,16 +1,14 @@
 ---
-title: "BAMSI"
-subtitle: "BAloxavir Meta-analysis in Severe Influenza"
-# Once the logo exists, the ADHD-HIV-PrEP "marquee" layout can be used here:
-# image: "images/bamsi_logo.png"
-# about:
-#   template: marquee
-#   image-shape: rectangle
-#   image-width: 60%
+pagetitle: "BAMSI – BAloxavir Meta-analysis in Severe Influenza"
+image: "images/logo/bamsi_logo_dark.svg"
 editor:
   markdown:
     wrap: 72
 ---
+
+::: bamsi-hero
+![](images/logo/bamsi_logo_dark.svg){fig-alt="BAMSI – BAloxavir Meta-analysis in Severe Influenza"}
+:::
 
 ::: bamsi-lead
 **BAMSI** is an international collaboration of trialists, patient and

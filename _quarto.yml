@@ -8,10 +8,13 @@ project:
 website:
   title: "BAMSI"
   description: "BAloxavir Meta-analysis in Severe Influenza: a prospective meta-analysis of randomised trials of baloxavir in people hospitalised with influenza."
+  favicon: images/logo/bamsi_favicon.svg
   back-to-top-navigation: true
   navbar:
     pinned: false
-    # logo: images/bamsi_logo.png   # add once the BAMSI logo is ready
+    title: false
+    logo: images/logo/bamsi_logo_compact_light.svg
+    logo-alt: "BAMSI home"
     left:
       - text: "The project"
         href: Project.qmd

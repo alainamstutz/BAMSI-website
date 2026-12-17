@@ -76,9 +76,9 @@ $toc-font-size: 1em;
     font-size: 1.15rem;
 }
 
-// Bigger navbar logo
+// Navbar logo
 .navbar .navbar-logo {
-    max-height: 64px;
+    max-height: 46px;
     min-height: 40px;
 }
 
@@ -163,6 +163,17 @@ h1, .h1 {
 /* =========================================================
    Shared content blocks (Home + The project)
    ========================================================= */
+
+// Home page logo
+.bamsi-hero {
+    margin: 1.5rem 0 2.2rem;
+
+    img {
+        width: 100%;
+        max-width: 560px;
+        height: auto;
+    }
+}
 
 // Opening paragraph, a little larger than body text
 .bamsi-lead {
