@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-38e04c58409439e74688f700b7ff6840.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-221006471586d01f6e79aa1632526b36.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -242,6 +242,34 @@ ul.task-list li input[type="checkbox"] {
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-trial-flagstone'] = new List('listing-trial-flagstone', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-trial-mdanderson .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-subtitle','listing-image','listing-affiliation','listing-order','listing-people_group',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-format","listing-editor","listing-engines","listing-language","listing-title","listing-subtitle","listing-people_group","listing-order","listing-affiliation","listing-page-layout","listing-image","listing-about","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-trial-mdanderson'] = new List('listing-trial-mdanderson', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -688,6 +716,27 @@ window.Quarto = {
     <div class="person-body">
       <div class="person-name">Nelson Lee</div>
       
+      
+    </div>
+  </a>
+  
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="md-anderson" class="level3 trial-block">
+<h3 class="anchored" data-anchor-id="md-anderson">MD Anderson</h3>
+<div id="listing-trial-mdanderson" class="quarto-listing quarto-listing-container-custom">
+
+<div class="people-grid">
+  
+  <a class="person-card" href="./people/roy-chemaly/index.html">
+    <img alt="Roy F Chemaly" src="./images/avatar-placeholder.svg" loading="lazy">
+    <div class="person-body">
+      <div class="person-name">Roy F Chemaly</div>
+      
+      
+      <div class="person-affil">UT MD Anderson Cancer Center, Houston, TX, USA</div>
       
     </div>
   </a>

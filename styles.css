@@ -517,8 +517,8 @@ a.person-card {
 // Trialists: trials side by side, compact horizontal cards
 .trial-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 0 1.4rem;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 0 1.1rem;
 }
 
 .trial-block .people-grid {

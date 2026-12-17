@@ -44,6 +44,12 @@ listing:
       people_group: "trial-flagstone"
     template: _ejs/people-grid.ejs
     fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: trial-mdanderson
+    contents: people
+    include:
+      people_group: "trial-mdanderson"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
   - id: advisory
     contents: people
     include:
@@ -127,6 +133,13 @@ trials will be invited as they are identified.
 ### FLAGSTONE
 
 ::: {#trial-flagstone}
+:::
+:::
+
+::: trial-block
+### MD Anderson
+
+::: {#trial-mdanderson}
 :::
 :::
 :::::

@@ -1,0 +1,21 @@
+---
+title: "Roy F Chemaly"
+subtitle: "MD Anderson"
+people_group: "trial-mdanderson"
+order: 1
+affiliation: "UT MD Anderson Cancer Center, Houston, TX, USA"
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p style="color:#495057;">Department of Infectious Diseases, Infection Control and Employee Health<br/>UT MD Anderson Cancer Center, Houston, TX, USA</p>
+<p>Collaborating trialist, MD Anderson trial. Professor and Chair, G. P. Bodey, Sr. Distinguished Professorship in Infectious Diseases, and Director of Clinical Virology Research. President of the International Immunocompromised Host Society (ICHS).</p>
+
+[← Back to the team](../../Team.qmd)
+:::

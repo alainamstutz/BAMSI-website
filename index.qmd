@@ -44,9 +44,6 @@ BAMSI]{.stat-label}
 ## In short
 
 -   Influenza places a large recurring burden on hospitals each winter.
-    Baloxavir works differently from the neuraminidase inhibitors (such
-    as oseltamivir) that have been the only antiviral class available
-    for people hospitalised with influenza.
 -   Evidence for baloxavir in hospitalised people is insufficient:
     guidelines rate the certainty as low, and clinical use varies.
 -   Most of the trial evidence has not been reported yet. This is a
@@ -61,12 +58,11 @@ BAMSI]{.stat-label}
 ::: {.bamsi-card .card-purple}
 ## A study within the review
 
-Alongside the meta-analysis, a **Study Within A Review (SWAR)** will,
-for the first time, prospectively compare aggregate-data and individual
-participant data approaches to prospective meta-analysis, generating
-evidence on how best to synthesise trial evidence rapidly in future
-pandemics.
+Alongside the meta-analysis, a **Study Within A Review (SWAR)** will
+prospectively compare aggregate-data and individual participant data
+approaches to prospective meta-analysis, generating evidence on how best
+to synthesise trial evidence rapidly in future pandemics.
+:::
 
 [Read about the project](Project.qmd){.bamsi-link} [Meet the
 team](Team.qmd){.bamsi-link}
-:::

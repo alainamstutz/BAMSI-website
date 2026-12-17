@@ -5,6 +5,12 @@ format: html
 
 <div class="news-wrapper">
 
+<div class="news-item amber">
+  <h2>December 2026</h2>
+  <p><strong>MD Anderson trial joins BAMSI</strong></p>
+  <p>The randomised trial of baloxavir at UT MD Anderson Cancer Center, Houston (led by Prof. Roy F Chemaly), has joined the BAMSI collaboration. Five of the six eligible trials are now part of BAMSI.</p>
+</div>
+
 <div class="news-item">
   <h2>December 2026</h2>
   <p>The BAMSI website goes online.</p>

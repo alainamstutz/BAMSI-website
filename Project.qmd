@@ -123,39 +123,13 @@ databases and trial registries are updated every 6 months.
 | REMAP-CAP     | Recruiting | \> 500       | 18 countries    | No antiviral                      | [Joined]{.status-joined}               |
 | INFLUENT      | Recruiting | 484          | Switzerland     | Placebo                           | [Joined]{.status-joined}               |
 | FLAGSTONE     | Published  | 363          | 25 countries    | Placebo + standard-of-care NAI    | [Joined]{.status-joined}               |
-| COMBO 1       | Unreported | 60           | USA             | Placebo + oseltamivir             | [Interested]{.status-pending}          |
-| MD Anderson   | Ongoing    | 60           | USA             | –                                 | [Awaiting reply]{.status-pending}      |
+| COMBO 1       | Unreported | 60           | USA             | Placebo + oseltamivir             | [Awaiting reply]{.status-pending}      |
+| MD Anderson   | Ongoing    | 60           | USA             | –                                 | [Joined]{.status-joined}               |
 
 ::: table-note
 Participant numbers for ongoing trials are current or planned
-recruitment. Status as of September 2026.
+recruitment. Status as of December 2026.
 :::
-:::
-
-::: bamsi-card
-## Outcomes and effect modifiers
-
-Outcomes and potential effect modifiers will be agreed by all BAMSI
-collaborators, including patient and public partners, and take into
-account the influenza core outcome set under development (FLU-CORE).
-
-### Outcomes under consideration
-
--   **Efficacy:** all-cause mortality at 28 days; progression to invasive
-    mechanical ventilation, renal replacement therapy, or death;
-    duration of hospital stay; ventilator- and organ support-free days;
-    clinical status at day 28; health-related quality of life (EQ-5D).
--   **Safety:** secondary infections, thrombotic events, major bleeding,
-    arrhythmia, seizures, and serious adverse events.
-
-### Potential effect modifiers
-
-Disease severity, age, sex, ethnicity, socioeconomic status,
-immunocompromised status, influenza type (A vs B), timing of treatment
-relative to symptom onset, and concomitant NAI use (IPD phase).
-
-Certainty of evidence will be assessed using GRADE, and the credibility
-of subgroup effects using ICEMAN.
 :::
 
 ::: {.bamsi-card .card-amber}
