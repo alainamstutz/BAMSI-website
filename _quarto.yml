@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "people/**/*.qmd"
+
+website:
+  title: "BAMSI"
+  description: "BAloxavir Meta-analysis in Severe Influenza: a prospective meta-analysis of randomised trials of baloxavir in people hospitalised with influenza."
+  back-to-top-navigation: true
+  navbar:
+    pinned: false
+    # logo: images/bamsi_logo.png   # add once the BAMSI logo is ready
+    left:
+      - text: "The project"
+        href: Project.qmd
+      - text: "Team"
+        href: Team.qmd
+      - text: "News"
+        href: News.qmd
+    right:
+      - icon: github
+        href: https://github.com/alainamstutz/BAMSI-website
+  page-footer: © 2026 BAMSI Collaboration &middot; Made with [![](https://www.r-project.org/logo/Rlogo.png){fig-alt="R" width=25px}](https://www.r-project.org) and
+      [![](https://quarto.org/quarto.png){fig-alt="Quarto" width=65px}](https://quarto.org/)
+  search: false
+
+format:
+  html:
+    theme: [quartz, styles.css]
+    mainfont: "Calibri, Candara, Segoe, Segoe UI, Optima, Arial, sans-serif"
+    fontsize: 1.05rem
+
+editor: visual

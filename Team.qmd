@@ -1,0 +1,153 @@
+---
+title: "The BAMSI collaboration"
+page-layout: full
+listing:
+  - id: core-lead
+    contents: people
+    include:
+      people_group: "core-lead"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: core
+    contents: people
+    include:
+      people_group: "core"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: ppie
+    contents: people
+    include:
+      people_group: "ppie"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: trial-recovery
+    contents: people
+    include:
+      people_group: "trial-recovery"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: trial-remapcap
+    contents: people
+    include:
+      people_group: "trial-remapcap"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: trial-influent
+    contents: people
+    include:
+      people_group: "trial-influent"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: trial-flagstone
+    contents: people
+    include:
+      people_group: "trial-flagstone"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: advisory
+    contents: people
+    include:
+      people_group: "advisory"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+  - id: stakeholder
+    contents: people
+    include:
+      people_group: "stakeholder"
+    template: _ejs/people-grid.ejs
+    fields: [title, subtitle, image, affiliation, order, people_group]
+---
+
+::: team-intro
+BAMSI brings together trialists, patient and public partners, evidence
+synthesis experts, clinicians and guideline developers. The
+collaboration is organised in four groups, supported by policy and
+regulatory stakeholders.
+:::
+
+::: team-group
+## BAMSI Core Team
+
+Scientific leadership, design and day-to-day management of the
+prospective meta-analysis and the study within a review.
+:::
+
+### Co-leads
+
+::: {#core-lead}
+:::
+
+### Core Team members
+
+::: {#core}
+:::
+
+::: {.team-group .group-ppie}
+## Patient and Public Involvement and Engagement (PPIE) Panel
+
+Ensures BAMSI addresses questions that are relevant and meaningful to
+patients and the public: prioritising outcomes and subgroups,
+interpreting findings, and co-producing plain-language summaries.
+:::
+
+::: {#ppie}
+:::
+
+::: {.team-group .group-trialists}
+## Collaborating Trialists
+
+Contribute to protocol development, provide data, and support
+interpretation and reporting of results. Teams of further eligible
+trials will be invited as they are identified.
+:::
+
+::::: trial-grid
+::: trial-block
+### RECOVERY
+
+::: {#trial-recovery}
+:::
+:::
+
+::: trial-block
+### REMAP-CAP
+
+::: {#trial-remapcap}
+:::
+:::
+
+::: trial-block
+### INFLUENT
+
+::: {#trial-influent}
+:::
+:::
+
+::: trial-block
+### FLAGSTONE
+
+::: {#trial-flagstone}
+:::
+:::
+:::::
+
+::: {.team-group .group-advisory}
+## International Advisory Group
+
+Independent strategic, methodological, clinical and policy advice at key
+points of the project, including the link to BMJ Rapid Recommendations
+and WHO guidelines.
+:::
+
+::: {#advisory}
+:::
+
+::: {.team-group .group-stakeholder}
+## Policy and regulatory stakeholders
+
+Key stakeholders from a policymaker and regulatory perspective, involved
+in translating the findings and in the SWAR stakeholder workshop.
+:::
+
+::: {#stakeholder}
+:::

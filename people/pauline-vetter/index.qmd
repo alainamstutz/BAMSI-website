@@ -1,0 +1,20 @@
+---
+title: "Pauline Vetter"
+subtitle: "INFLUENT"
+people_group: "trial-influent"
+order: 1
+affiliation: ""
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p>Collaborating trialist, INFLUENT trial.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

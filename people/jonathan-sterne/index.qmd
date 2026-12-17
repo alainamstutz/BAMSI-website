@@ -1,0 +1,21 @@
+---
+title: "Jonathan Sterne"
+subtitle: "Methodological advice"
+people_group: "advisory"
+order: 5
+affiliation: "University of Bristol, Bristol, UK"
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p style="color:#495057;">University of Bristol, Bristol, UK</p>
+<p>Professor of Medical Statistics and Epidemiology with extensive experience in evidence synthesis; methods lead for the WHO REACT team and associated prospective meta-analyses.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

@@ -1,0 +1,25 @@
+---
+title: "Alain Amstutz"
+subtitle: "Co-lead · Clinical"
+people_group: "core-lead"
+order: 2
+affiliation: "University Hospital Basel, Basel, Switzerland; University of Bristol, Bristol, UK; Oslo University Hospital, Oslo, Norway"
+page-layout: full
+image: alain.jpg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: alain.jpg
+  links:
+    - icon: link
+      text: More information
+      href: https://universe.unibas.ch/people/3323/94/overview
+---
+
+::: profile-text
+<p style="color:#495057;">University Hospital Basel, Basel, Switzerland<br/>University of Bristol, Bristol, UK<br/>Oslo University Hospital, Oslo, Norway</p>
+<p>Clinician-researcher with experience designing, delivering and analysing large international randomised trials and IPD meta-analyses in respiratory and infectious diseases. Member of the PROACT EU-Response methods team.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

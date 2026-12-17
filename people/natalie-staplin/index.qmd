@@ -1,0 +1,20 @@
+---
+title: "Natalie Staplin"
+subtitle: "RECOVERY"
+people_group: "trial-recovery"
+order: 2
+affiliation: ""
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p>Collaborating trialist, RECOVERY trial.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

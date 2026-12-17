@@ -1,0 +1,25 @@
+---
+title: "News"
+format: html
+---
+
+<div class="news-wrapper">
+
+<div class="news-item">
+  <h2>December 2026</h2>
+  <p>The BAMSI website goes online.</p>
+</div>
+
+<div class="news-item purple">
+  <h2>16.09.2026</h2>
+  <p><strong>BAMSI presented at ICTMC 2026, Birmingham</strong></p>
+  <p>Alain Amstutz presented the BAMSI prospective meta-analysis and study within a review at the International Clinical Trials Methodology Conference (ICTMC). Data-sharing agreements have been initiated with four trials, and the draft protocols and analysis plans for the PMA and SWAR are under development.</p>
+</div>
+
+<div class="news-item amber">
+  <h2>May 2026</h2>
+  <p><strong>Six eligible trials identified</strong></p>
+  <p>Our systematic search identified six randomised trials of baloxavir in people hospitalised with influenza. Four of them (RECOVERY, REMAP-CAP, INFLUENT and FLAGSTONE), representing more than 97% of the randomised participants, have joined the BAMSI collaboration.</p>
+</div>
+
+</div>

@@ -1,0 +1,21 @@
+---
+title: "Irene Oldfather"
+subtitle: "Patient advocate"
+people_group: "ppie"
+order: 1
+affiliation: "UK"
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p style="color:#495057;">UK</p>
+<p>Patient advocate with experience contributing to health research from a patient and public perspective.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

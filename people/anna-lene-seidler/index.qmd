@@ -1,0 +1,20 @@
+---
+title: "Anna Lene Seidler"
+subtitle: "Prospective meta-analysis methods"
+people_group: "core"
+order: 4
+affiliation: ""
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p>Methodologist specialising in prospective meta-analysis of individual participant data and the development of PMA methodology. Co-convenor of the Cochrane Prospective Meta-analysis Methods Group.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

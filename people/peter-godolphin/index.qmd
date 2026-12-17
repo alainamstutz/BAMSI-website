@@ -1,0 +1,21 @@
+---
+title: "Peter Godolphin"
+subtitle: "Co-lead · Methodology"
+people_group: "core-lead"
+order: 1
+affiliation: "University College London, London, UK"
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p style="color:#495057;">University College London, London, UK</p>
+<p>Methodologist and statistician with expertise in the conduct and coordination of large international prospective meta-analyses as part of the WHO REACT core team, IPD meta-analysis and subgroup analysis methods. Associate Convenor of the Cochrane Prospective Meta-analysis Methods Group.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

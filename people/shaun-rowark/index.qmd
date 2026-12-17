@@ -1,0 +1,21 @@
+---
+title: "Shaun Rowark"
+subtitle: "NICE"
+people_group: "stakeholder"
+order: 1
+affiliation: "National Institute for Health and Care Excellence (NICE)"
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p style="color:#495057;">National Institute for Health and Care Excellence (NICE)</p>
+<p>Policy stakeholder for BAMSI.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

@@ -1,0 +1,188 @@
+---
+title: "The project"
+subtitle: "A prospective meta-analysis and study within a review"
+toc: true
+toc-title: "On this page"
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: bamsi-lead
+**Aim:** to assess the overall benefits and harms of baloxavir compared
+with placebo and/or standard of care in people hospitalised with
+influenza, and whether any effects vary based on clinically important
+effect modifiers, to directly inform UK and international clinical
+guidelines.
+:::
+
+::: bamsi-card
+## Why baloxavir?
+
+Baloxavir marboxil is a cap-dependent endonuclease inhibitor, active
+against influenza A and B. Its mechanism is independent of
+neuraminidase, so it offers a different therapeutic target to the
+neuraminidase inhibitors (NAIs, such as oseltamivir) and is relevant to
+both clinical care and pandemic preparedness.
+
+Baloxavir is effective in people with milder influenza treated in the
+community, but the evidence in people who are hospitalised remains
+insufficient:
+
+-   The only published trial in hospitalised people (FLAGSTONE) showed
+    no improvement in time to clinical recovery, but did not rule out a
+    substantial benefit.
+-   UK guidance positions baloxavir as a third-line option for severe
+    influenza, noting the limited evidence; the 2024 WHO guideline gives
+    a conditional recommendation based on low-certainty evidence.
+-   As a result, clinical use varies within and across countries.
+:::
+
+::: bamsi-card
+## Why a prospective meta-analysis?
+
+In a **prospective meta-analysis (PMA)**, all relevant trials are
+identified and all methods are planned **before** the trial results are
+known. This reduces the potential for bias, and close collaboration
+with the trial teams allows outcomes, definitions and subgroups to be
+harmonised while the trials are still running.
+
+With most of the randomised evidence still to emerge (the published
+FLAGSTONE trial represents less than 12% of it), baloxavir in
+hospitalised influenza is an ideal case for a PMA.
+:::
+
+::: bamsi-card
+## Design
+
+The project has two work packages.
+
+### WP1: Prospective meta-analysis in two phases
+
+::: bamsi-flow
+::: {.flow-box .ad}
+::: flow-tag
+Phase 1 · rapid
+:::
+
+::: flow-title
+Aggregate data (AD)
+:::
+
+Harmonised summary data from each trial on a pre-specified set of key
+outcomes and categorical subgroups, to inform the 2028/29 influenza
+season.
+:::
+
+::: flow-arrow
+→
+:::
+
+::: {.flow-box .ipd}
+::: flow-tag
+Phase 2 · in-depth
+:::
+
+::: flow-title
+Individual participant data (IPD)
+:::
+
+All outcomes and effect modifiers, including flexible modelling of
+continuous factors such as treatment timing and age, and concomitant
+NAI use.
+:::
+:::
+
+Both phases follow a single protocol, with separate statistical analysis
+plans finalised before outcome data are received.
+
+### WP2: Study Within A Review (SWAR)
+
+::: flow-swar
+A PMA can be based on either AD or IPD, yet the two approaches have
+never been compared directly. Running alongside WP1, the SWAR
+prospectively records the time and resources needed, the quality and
+granularity of the data, the data checks possible, and the reliability
+and usability of the findings for each approach. Results are discussed
+at a final workshop with all stakeholder groups.
+:::
+:::
+
+::: bamsi-card
+## Eligible trials
+
+Eligible are randomised trials comparing baloxavir with usual care
+and/or placebo in people hospitalised with laboratory-confirmed
+influenza, regardless of publication status, including trials in which
+baloxavir is co-administered with an NAI. Searches of bibliographic
+databases and trial registries are updated every 6 months.
+
+| Trial         | Status     | Participants | Recruitment     | Comparator                        | BAMSI                                  |
+|---------------|------------|--------------|-----------------|-----------------------------------|----------------------------------------|
+| RECOVERY      | Recruiting | \> 1,000     | 15 countries    | Standard of care                  | [Joined]{.status-joined}               |
+| REMAP-CAP     | Recruiting | \> 500       | 18 countries    | No antiviral                      | [Joined]{.status-joined}               |
+| INFLUENT      | Recruiting | 484          | Switzerland     | Placebo                           | [Joined]{.status-joined}               |
+| FLAGSTONE     | Published  | 363          | 25 countries    | Placebo + standard-of-care NAI    | [Joined]{.status-joined}               |
+| COMBO 1       | Unreported | 60           | USA             | Placebo + oseltamivir             | [Interested]{.status-pending}          |
+| MD Anderson   | Ongoing    | 60           | USA             | –                                 | [Awaiting reply]{.status-pending}      |
+
+::: table-note
+Participant numbers for ongoing trials are current or planned
+recruitment. Status as of September 2026.
+:::
+:::
+
+::: bamsi-card
+## Outcomes and effect modifiers
+
+Outcomes and potential effect modifiers will be agreed by all BAMSI
+collaborators, including patient and public partners, and take into
+account the influenza core outcome set under development (FLU-CORE).
+
+### Outcomes under consideration
+
+-   **Efficacy:** all-cause mortality at 28 days; progression to invasive
+    mechanical ventilation, renal replacement therapy, or death;
+    duration of hospital stay; ventilator- and organ support-free days;
+    clinical status at day 28; health-related quality of life (EQ-5D).
+-   **Safety:** secondary infections, thrombotic events, major bleeding,
+    arrhythmia, seizures, and serious adverse events.
+
+### Potential effect modifiers
+
+Disease severity, age, sex, ethnicity, socioeconomic status,
+immunocompromised status, influenza type (A vs B), timing of treatment
+relative to symptom onset, and concomitant NAI use (IPD phase).
+
+Certainty of evidence will be assessed using GRADE, and the credibility
+of subgroup effects using ICEMAN.
+:::
+
+::: {.bamsi-card .card-amber}
+## From evidence to guidelines
+
+Results from each phase will be provided directly to the **MAGIC
+Evidence Ecosystem Foundation**, which works with the BMJ to develop
+**BMJ Rapid Recommendations**, the basis of the **WHO influenza
+guidelines**. In parallel, findings will be shared with UK decision
+makers (NICE, MHRA, UKHSA).
+
+People with lived experience of serious illness are involved
+throughout: in prioritising outcomes and subgroups, interpreting
+findings, and co-producing plain-language summaries.
+:::
+
+::: {.bamsi-card .card-grey}
+## Timeline
+
+The project runs over 24 months (2027–2028), aligned with the planned
+completion of the ongoing trials by early 2028.
+
+-   **2027:** protocol and analysis plans finalised and registered;
+    data-sharing agreements; pilot data collection with completed
+    trials.
+-   **Early–mid 2028:** AD-phase results to the guideline panel, ahead of
+    the 2028/29 influenza season.
+-   **Late 2028:** IPD-phase results, SWAR stakeholder workshop and
+    publications.
+:::

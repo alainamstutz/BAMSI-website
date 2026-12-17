@@ -1,0 +1,74 @@
+---
+title: "BAMSI"
+subtitle: "BAloxavir Meta-analysis in Severe Influenza"
+# Once the logo exists, the ADHD-HIV-PrEP "marquee" layout can be used here:
+# image: "images/bamsi_logo.png"
+# about:
+#   template: marquee
+#   image-shape: rectangle
+#   image-width: 60%
+editor:
+  markdown:
+    wrap: 72
+---
+
+::: bamsi-lead
+**BAMSI** is an international collaboration of trialists, patient and
+public partners, evidence synthesis experts, clinicians and guideline
+developers. Together we are conducting a **prospective meta-analysis**
+of randomised trials of the antiviral **baloxavir** in people
+hospitalised with influenza, to directly inform clinical guidelines.
+:::
+
+::: bamsi-stats
+::: bamsi-stat
+[≈ 30,000]{.stat-number} [influenza hospitalisations each year in
+England]{.stat-label}
+:::
+
+::: bamsi-stat
+[6]{.stat-number} [eligible randomised trials identified, most still
+ongoing]{.stat-label}
+:::
+
+::: bamsi-stat
+[\> 2,500]{.stat-number} [hospitalised participants expected across the
+trials]{.stat-label}
+:::
+
+::: bamsi-stat
+[\> 97%]{.stat-number} [of the randomised evidence already part of
+BAMSI]{.stat-label}
+:::
+:::
+
+::: bamsi-card
+## In short
+
+-   Influenza places a large recurring burden on hospitals each winter.
+    Baloxavir works differently from the neuraminidase inhibitors (such
+    as oseltamivir) that have been the only antiviral class available
+    for people hospitalised with influenza.
+-   Evidence for baloxavir in hospitalised people is insufficient:
+    guidelines rate the certainty as low, and clinical use varies.
+-   Most of the trial evidence has not been reported yet. This is a
+    unique opportunity to plan the meta-analysis **before** the results
+    are known.
+-   BAMSI will first deliver rapid results using **aggregate data**,
+    followed by an in-depth analysis of **individual participant data**.
+-   Results feed directly into the **MAGIC / BMJ Rapid Recommendations**
+    process and updated **WHO influenza guidelines**.
+:::
+
+::: {.bamsi-card .card-purple}
+## A study within the review
+
+Alongside the meta-analysis, a **Study Within A Review (SWAR)** will,
+for the first time, prospectively compare aggregate-data and individual
+participant data approaches to prospective meta-analysis, generating
+evidence on how best to synthesise trial evidence rapidly in future
+pandemics.
+
+[Read about the project](Project.qmd){.bamsi-link} [Meet the
+team](Team.qmd){.bamsi-link}
+:::

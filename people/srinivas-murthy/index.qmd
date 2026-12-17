@@ -1,0 +1,20 @@
+---
+title: "Srinivas Murthy"
+subtitle: "REMAP-CAP"
+people_group: "trial-remapcap"
+order: 1
+affiliation: ""
+page-layout: full
+image: ../../images/avatar-placeholder.svg
+about:
+  id: about
+  template: jolla
+  image-shape: round
+  image: ../../images/avatar-placeholder.svg
+---
+
+::: profile-text
+<p>Collaborating trialist, REMAP-CAP (Influenza Domain). Member of the FLU-CORE core outcome set steering committee.</p>
+
+[← Back to the team](../../Team.qmd)
+:::

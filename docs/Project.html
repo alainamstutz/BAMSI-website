@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>The project – BAMSI</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-569dad3cf6ca4a065d562c3b809ae96a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">BAMSI</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./Project.html" aria-current="page"> 
+<span class="menu-text">The project</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./Team.html"> 
+<span class="menu-text">Team</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./News.html"> 
+<span class="menu-text">News</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/alainamstutz/BAMSI-website"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#why-baloxavir" id="toc-why-baloxavir" class="nav-link active" data-scroll-target="#why-baloxavir">Why baloxavir?</a></li>
+  <li><a href="#why-a-prospective-meta-analysis" id="toc-why-a-prospective-meta-analysis" class="nav-link" data-scroll-target="#why-a-prospective-meta-analysis">Why a prospective meta-analysis?</a></li>
+  <li><a href="#design" id="toc-design" class="nav-link" data-scroll-target="#design">Design</a>
+  <ul class="collapse">
+  <li><a href="#wp1-prospective-meta-analysis-in-two-phases" id="toc-wp1-prospective-meta-analysis-in-two-phases" class="nav-link" data-scroll-target="#wp1-prospective-meta-analysis-in-two-phases">WP1: Prospective meta-analysis in two phases</a></li>
+  <li><a href="#wp2-study-within-a-review-swar" id="toc-wp2-study-within-a-review-swar" class="nav-link" data-scroll-target="#wp2-study-within-a-review-swar">WP2: Study Within A Review (SWAR)</a></li>
+  </ul></li>
+  <li><a href="#eligible-trials" id="toc-eligible-trials" class="nav-link" data-scroll-target="#eligible-trials">Eligible trials</a></li>
+  <li><a href="#outcomes-and-effect-modifiers" id="toc-outcomes-and-effect-modifiers" class="nav-link" data-scroll-target="#outcomes-and-effect-modifiers">Outcomes and effect modifiers</a>
+  <ul class="collapse">
+  <li><a href="#outcomes-under-consideration" id="toc-outcomes-under-consideration" class="nav-link" data-scroll-target="#outcomes-under-consideration">Outcomes under consideration</a></li>
+  <li><a href="#potential-effect-modifiers" id="toc-potential-effect-modifiers" class="nav-link" data-scroll-target="#potential-effect-modifiers">Potential effect modifiers</a></li>
+  </ul></li>
+  <li><a href="#from-evidence-to-guidelines" id="toc-from-evidence-to-guidelines" class="nav-link" data-scroll-target="#from-evidence-to-guidelines">From evidence to guidelines</a></li>
+  <li><a href="#timeline" id="toc-timeline" class="nav-link" data-scroll-target="#timeline">Timeline</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">The project</h1>
+<p class="subtitle lead">A prospective meta-analysis and study within a review</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="bamsi-lead">
+<p><strong>Aim:</strong> to assess the overall benefits and harms of baloxavir compared with placebo and/or standard of care in people hospitalised with influenza, and whether any effects vary based on clinically important effect modifiers, to directly inform UK and international clinical guidelines.</p>
+</div>
+<section id="why-baloxavir" class="level2 bamsi-card">
+<h2 class="anchored" data-anchor-id="why-baloxavir">Why baloxavir?</h2>
+<p>Baloxavir marboxil is a cap-dependent endonuclease inhibitor, active against influenza A and B. Its mechanism is independent of neuraminidase, so it offers a different therapeutic target to the neuraminidase inhibitors (NAIs, such as oseltamivir) and is relevant to both clinical care and pandemic preparedness.</p>
+<p>Baloxavir is effective in people with milder influenza treated in the community, but the evidence in people who are hospitalised remains insufficient:</p>
+<ul>
+<li>The only published trial in hospitalised people (FLAGSTONE) showed no improvement in time to clinical recovery, but did not rule out a substantial benefit.</li>
+<li>UK guidance positions baloxavir as a third-line option for severe influenza, noting the limited evidence; the 2024 WHO guideline gives a conditional recommendation based on low-certainty evidence.</li>
+<li>As a result, clinical use varies within and across countries.</li>
+</ul>
+</section>
+<section id="why-a-prospective-meta-analysis" class="level2 bamsi-card">
+<h2 class="anchored" data-anchor-id="why-a-prospective-meta-analysis">Why a prospective meta-analysis?</h2>
+<p>In a <strong>prospective meta-analysis (PMA)</strong>, all relevant trials are identified and all methods are planned <strong>before</strong> the trial results are known. This reduces the potential for bias, and close collaboration with the trial teams allows outcomes, definitions and subgroups to be harmonised while the trials are still running.</p>
+<p>With most of the randomised evidence still to emerge (the published FLAGSTONE trial represents less than 12% of it), baloxavir in hospitalised influenza is an ideal case for a PMA.</p>
+</section>
+<section id="design" class="level2 bamsi-card">
+<h2 class="anchored" data-anchor-id="design">Design</h2>
+<p>The project has two work packages.</p>
+<section id="wp1-prospective-meta-analysis-in-two-phases" class="level3">
+<h3 class="anchored" data-anchor-id="wp1-prospective-meta-analysis-in-two-phases">WP1: Prospective meta-analysis in two phases</h3>
+<div class="bamsi-flow">
+<div class="flow-box ad">
+<div class="flow-tag">
+<p>Phase 1 · rapid</p>
+</div>
+<div class="flow-title">
+<p>Aggregate data (AD)</p>
+</div>
+<p>Harmonised summary data from each trial on a pre-specified set of key outcomes and categorical subgroups, to inform the 2028/29 influenza season.</p>
+</div>
+<div class="flow-arrow">
+<p>→</p>
+</div>
+<div class="flow-box ipd">
+<div class="flow-tag">
+<p>Phase 2 · in-depth</p>
+</div>
+<div class="flow-title">
+<p>Individual participant data (IPD)</p>
+</div>
+<p>All outcomes and effect modifiers, including flexible modelling of continuous factors such as treatment timing and age, and concomitant NAI use.</p>
+</div>
+</div>
+<p>Both phases follow a single protocol, with separate statistical analysis plans finalised before outcome data are received.</p>
+</section>
+<section id="wp2-study-within-a-review-swar" class="level3">
+<h3 class="anchored" data-anchor-id="wp2-study-within-a-review-swar">WP2: Study Within A Review (SWAR)</h3>
+<div class="flow-swar">
+<p>A PMA can be based on either AD or IPD, yet the two approaches have never been compared directly. Running alongside WP1, the SWAR prospectively records the time and resources needed, the quality and granularity of the data, the data checks possible, and the reliability and usability of the findings for each approach. Results are discussed at a final workshop with all stakeholder groups.</p>
+</div>
+</section>
+</section>
+<section id="eligible-trials" class="level2 bamsi-card">
+<h2 class="anchored" data-anchor-id="eligible-trials">Eligible trials</h2>
+<p>Eligible are randomised trials comparing baloxavir with usual care and/or placebo in people hospitalised with laboratory-confirmed influenza, regardless of publication status, including trials in which baloxavir is co-administered with an NAI. Searches of bibliographic databases and trial registries are updated every 6 months.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 9%">
+<col style="width: 10%">
+<col style="width: 12%">
+<col style="width: 26%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Status</th>
+<th>Participants</th>
+<th>Recruitment</th>
+<th>Comparator</th>
+<th>BAMSI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RECOVERY</td>
+<td>Recruiting</td>
+<td>&gt; 1,000</td>
+<td>15 countries</td>
+<td>Standard of care</td>
+<td><span class="status-joined">Joined</span></td>
+</tr>
+<tr class="even">
+<td>REMAP-CAP</td>
+<td>Recruiting</td>
+<td>&gt; 500</td>
+<td>18 countries</td>
+<td>No antiviral</td>
+<td><span class="status-joined">Joined</span></td>
+</tr>
+<tr class="odd">
+<td>INFLUENT</td>
+<td>Recruiting</td>
+<td>484</td>
+<td>Switzerland</td>
+<td>Placebo</td>
+<td><span class="status-joined">Joined</span></td>
+</tr>
+<tr class="even">
+<td>FLAGSTONE</td>
+<td>Published</td>
+<td>363</td>
+<td>25 countries</td>
+<td>Placebo + standard-of-care NAI</td>
+<td><span class="status-joined">Joined</span></td>
+</tr>
+<tr class="odd">
+<td>COMBO 1</td>
+<td>Unreported</td>
+<td>60</td>
+<td>USA</td>
+<td>Placebo + oseltamivir</td>
+<td><span class="status-pending">Interested</span></td>
+</tr>
+<tr class="even">
+<td>MD Anderson</td>
+<td>Ongoing</td>
+<td>60</td>
+<td>USA</td>
+<td>–</td>
+<td><span class="status-pending">Awaiting reply</span></td>
+</tr>
+</tbody>
+</table>
+<div class="table-note">
+<p>Participant numbers for ongoing trials are current or planned recruitment. Status as of September 2026.</p>
+</div>
+</section>
+<section id="outcomes-and-effect-modifiers" class="level2 bamsi-card">
+<h2 class="anchored" data-anchor-id="outcomes-and-effect-modifiers">Outcomes and effect modifiers</h2>
+<p>Outcomes and potential effect modifiers will be agreed by all BAMSI collaborators, including patient and public partners, and take into account the influenza core outcome set under development (FLU-CORE).</p>
+<section id="outcomes-under-consideration" class="level3">
+<h3 class="anchored" data-anchor-id="outcomes-under-consideration">Outcomes under consideration</h3>
+<ul>
+<li><strong>Efficacy:</strong> all-cause mortality at 28 days; progression to invasive mechanical ventilation, renal replacement therapy, or death; duration of hospital stay; ventilator- and organ support-free days; clinical status at day 28; health-related quality of life (EQ-5D).</li>
+<li><strong>Safety:</strong> secondary infections, thrombotic events, major bleeding, arrhythmia, seizures, and serious adverse events.</li>
+</ul>
+</section>
+<section id="potential-effect-modifiers" class="level3">
+<h3 class="anchored" data-anchor-id="potential-effect-modifiers">Potential effect modifiers</h3>
+<p>Disease severity, age, sex, ethnicity, socioeconomic status, immunocompromised status, influenza type (A vs B), timing of treatment relative to symptom onset, and concomitant NAI use (IPD phase).</p>
+<p>Certainty of evidence will be assessed using GRADE, and the credibility of subgroup effects using ICEMAN.</p>
+</section>
+</section>
+<section id="from-evidence-to-guidelines" class="level2 bamsi-card card-amber">
+<h2 class="anchored" data-anchor-id="from-evidence-to-guidelines">From evidence to guidelines</h2>
+<p>Results from each phase will be provided directly to the <strong>MAGIC Evidence Ecosystem Foundation</strong>, which works with the BMJ to develop <strong>BMJ Rapid Recommendations</strong>, the basis of the <strong>WHO influenza guidelines</strong>. In parallel, findings will be shared with UK decision makers (NICE, MHRA, UKHSA).</p>
+<p>People with lived experience of serious illness are involved throughout: in prioritising outcomes and subgroups, interpreting findings, and co-producing plain-language summaries.</p>
+</section>
+<section id="timeline" class="level2 bamsi-card card-grey">
+<h2 class="anchored" data-anchor-id="timeline">Timeline</h2>
+<p>The project runs over 24 months (2027–2028), aligned with the planned completion of the ongoing trials by early 2028.</p>
+<ul>
+<li><strong>2027:</strong> protocol and analysis plans finalised and registered; data-sharing agreements; pilot data collection with completed trials.</li>
+<li><strong>Early–mid 2028:</strong> AD-phase results to the guideline panel, ahead of the 2028/29 influenza season.</li>
+<li><strong>Late 2028:</strong> IPD-phase results, SWAR stakeholder workshop and publications.</li>
+</ul>
+</section>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 BAMSI Collaboration · Made with <a href="https://www.r-project.org"><img src="https://www.r-project.org/logo/Rlogo.png" class="img-fluid" alt="R" width="25"></a> and <a href="https://quarto.org/"><img src="https://quarto.org/quarto.png" class="img-fluid" alt="Quarto" width="65"></a></p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
