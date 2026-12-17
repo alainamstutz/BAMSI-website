@@ -3,7 +3,7 @@ title: "Kate Sturgeon"
 subtitle: "PPIE lead"
 people_group: "core"
 order: 5
-affiliation: ""
+affiliation: "University College London, London, UK"
 page-layout: full
 image: ../../images/avatar-placeholder.svg
 about:
@@ -14,6 +14,7 @@ about:
 ---
 
 ::: profile-text
+<p style="color:#495057;">University College London, London, UK</p>
 <p>Experienced patient and public involvement and engagement (PPIE) practitioner, coordinating all BAMSI PPIE activities.</p>
 
 [← Back to the team](../../Team.qmd)

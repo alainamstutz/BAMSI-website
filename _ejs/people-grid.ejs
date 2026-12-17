@@ -8,7 +8,6 @@
 <div class="people-grid<%= lead ? ' people-grid-lead' : '' %>">
   <% for (const item of items) { %>
   <a class="person-card" href="<%- item.path %>">
-    <img alt="<%= item.title %>" src="<%- item.image %>" loading="lazy" />
     <div class="person-body">
       <div class="person-name"><%= item.title %></div>
       <% if (item.subtitle && !String(item.people_group).startsWith("trial-")) { %>

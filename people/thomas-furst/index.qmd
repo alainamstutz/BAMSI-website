@@ -3,7 +3,7 @@ title: "Thomas Fürst"
 subtitle: "Information specialist"
 people_group: "core"
 order: 6
-affiliation: ""
+affiliation: "University of Basel, Basel, Switzerland"
 page-layout: full
 image: ../../images/avatar-placeholder.svg
 about:
@@ -14,6 +14,7 @@ about:
 ---
 
 ::: profile-text
+<p style="color:#495057;">University of Basel, Basel, Switzerland</p>
 <p>Information specialist and evidence synthesis methodologist with expertise in advanced search methodology and trial identification, including for international guidelines delivered through the MAGIC evidence ecosystem.</p>
 
 [← Back to the team](../../Team.qmd)

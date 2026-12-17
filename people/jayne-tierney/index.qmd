@@ -1,6 +1,6 @@
 ---
 title: "Jayne Tierney"
-subtitle: "IPD & AD meta-analysis methods"
+subtitle: "SWAR lead"
 people_group: "core"
 order: 3
 affiliation: "University College London, London, UK"

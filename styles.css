@@ -539,3 +539,27 @@ a.person-card {
     }
     .person-body { padding: 0.5rem 0.7rem 0.5rem 0.2rem; }
 }
+
+// Text-only person cards (no photos)
+a.person-card {
+    border-top: 3px solid $teal;
+
+    .person-body { padding: 0.9rem 1.05rem 1rem; }
+    .person-name { font-size: 1.05rem; }
+}
+
+.people-grid-lead a.person-card {
+    border-top-width: 4px;
+    .person-name { font-size: 1.15rem; }
+}
+
+#listing-ppie a.person-card                { border-top-color: $purple; }
+[id^="listing-trial-"] a.person-card       { border-top-color: $orange; }
+#listing-advisory a.person-card            { border-top-color: $blue; }
+#listing-stakeholder a.person-card         { border-top-color: $gray-600; }
+
+.people-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+.trial-block a.person-card .person-body { padding: 0.65rem 0.9rem; }
