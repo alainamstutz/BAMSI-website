@@ -3,65 +3,65 @@ title: "The BAMSI collaboration"
 page-layout: full
 listing:
   - id: core-lead
-    contents: people
+    contents: people.yml
     include:
       people_group: "core-lead"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: core
-    contents: people
+    contents: people.yml
     include:
       people_group: "core"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: ppie
-    contents: people
+    contents: people.yml
     include:
       people_group: "ppie"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: trial-recovery
-    contents: people
+    contents: people.yml
     include:
       people_group: "trial-recovery"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: trial-remapcap
-    contents: people
+    contents: people.yml
     include:
       people_group: "trial-remapcap"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: trial-influent
-    contents: people
+    contents: people.yml
     include:
       people_group: "trial-influent"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: trial-flagstone
-    contents: people
+    contents: people.yml
     include:
       people_group: "trial-flagstone"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: trial-mdanderson
-    contents: people
+    contents: people.yml
     include:
       people_group: "trial-mdanderson"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: advisory
-    contents: people
+    contents: people.yml
     include:
       people_group: "advisory"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
   - id: stakeholder
-    contents: people
+    contents: people.yml
     include:
       people_group: "stakeholder"
     template: _ejs/people-grid.ejs
-    fields: [title, subtitle, image, affiliation, order, people_group]
+    fields: [title, subtitle, affiliation, order, people_group]
 ---
 
 ::: team-intro

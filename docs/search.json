@@ -1,96 +1,5 @@
 [
   {
-    "objectID": "people/thomas-furst/index.html",
-    "href": "people/thomas-furst/index.html",
-    "title": "Thomas Fürst",
-    "section": "",
-    "text": "University of Basel, Basel, Switzerland\n\n\nInformation specialist and evidence synthesis methodologist with expertise in advanced search methodology and trial identification, including for international guidelines delivered through the MAGIC evidence ecosystem.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/stephan-schobinger/index.html",
-    "href": "people/stephan-schobinger/index.html",
-    "title": "Stephan Schobinger",
-    "section": "",
-    "text": "Switzerland\n\n\nMember of the BAMSI patient and public involvement and engagement panel.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/shaun-rowark/index.html",
-    "href": "people/shaun-rowark/index.html",
-    "title": "Shaun Rowark",
-    "section": "",
-    "text": "National Institute for Health and Care Excellence (NICE)\n\n\nPolicy stakeholder for BAMSI.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/roy-chemaly/index.html",
-    "href": "people/roy-chemaly/index.html",
-    "title": "Roy F Chemaly",
-    "section": "",
-    "text": "Department of Infectious Diseases, Infection Control and Employee HealthUT MD Anderson Cancer Center, Houston, TX, USA\n\n\nCollaborating trialist, MD Anderson trial. Professor and Chair, G. P. Bodey, Sr. Distinguished Professorship in Infectious Diseases, and Director of Clinical Virology Research. President of the International Immunocompromised Host Society (ICHS).\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/peter-horby/index.html",
-    "href": "people/peter-horby/index.html",
-    "title": "Peter Horby",
-    "section": "",
-    "text": "Collaborating trialist, RECOVERY trial.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/pauline-vetter/index.html",
-    "href": "people/pauline-vetter/index.html",
-    "title": "Pauline Vetter",
-    "section": "",
-    "text": "Collaborating trialist, INFLUENT trial.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/natalie-staplin/index.html",
-    "href": "people/natalie-staplin/index.html",
-    "title": "Natalie Staplin",
-    "section": "",
-    "text": "Collaborating trialist, RECOVERY trial.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/lennie-derde/index.html",
-    "href": "people/lennie-derde/index.html",
-    "title": "Lennie Derde",
-    "section": "",
-    "text": "Collaborating trialist, REMAP-CAP (Influenza Domain).\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/karine-lacombe/index.html",
-    "href": "people/karine-lacombe/index.html",
-    "title": "Karine Lacombe",
-    "section": "",
-    "text": "Sorbonne University / AP-HP, Paris, France\n\n\nProfessor of Infectious Diseases and Consultant in Infectious Diseases. Principal Investigator of PROACT EU-Response.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/jayne-tierney/index.html",
-    "href": "people/jayne-tierney/index.html",
-    "title": "Jayne Tierney",
-    "section": "",
-    "text": "University College London, London, UK\n\n\nExpert in IPD and aggregate data meta-analysis and related methodology, including governing large international collaborations. Developer of the FAME approach to prospective meta-analysis of aggregate data.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/gian-luca-di-tanna/index.html",
-    "href": "people/gian-luca-di-tanna/index.html",
-    "title": "Gian Luca Di Tanna",
-    "section": "",
-    "text": "University of Galway, Galway, Ireland\n\n\nProfessor of Health Research Methodology and Head of Evidence Science, with extensive experience in health technology assessment, economic evaluation and evidence synthesis.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/claire-vale/index.html",
-    "href": "people/claire-vale/index.html",
-    "title": "Claire Vale",
-    "section": "",
-    "text": "University College London, London, UK\n\n\nExpert in systematic review and meta-analysis conduct and applied methodology, leading large collaborative meta-analyses of aggregate and individual participant data, including prospective meta-analyses of the WHO REACT Working Group.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/anna-lene-seidler/index.html",
-    "href": "people/anna-lene-seidler/index.html",
-    "title": "Anna Lene Seidler",
-    "section": "",
-    "text": "University of Rostock, Rostock, Germany\n\n\nMethodologist specialising in prospective meta-analysis of individual participant data and the development of PMA methodology. Co-convenor of the Cochrane Prospective Meta-analysis Methods Group.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "BAMSI",
@@ -144,7 +53,7 @@
     "href": "Project.html#eligible-trials",
     "title": "The project",
     "section": "Eligible trials",
-    "text": "Eligible trials\nEligible are randomised trials comparing baloxavir with usual care and/or placebo in people hospitalised with laboratory-confirmed influenza, regardless of publication status, including trials in which baloxavir is co-administered with an NAI. Searches of bibliographic databases and trial registries are updated every 6 months.\n\n\n\n\n\n\n\n\n\n\n\nTrial\nStatus\nParticipants\nRecruitment\nComparator\nBAMSI\n\n\n\n\nRECOVERY\nRecruiting\n&gt; 1,000\n15 countries\nStandard of care\nJoined\n\n\nREMAP-CAP\nRecruiting\n&gt; 500\n18 countries\nNo antiviral\nJoined\n\n\nINFLUENT\nRecruiting\n484\nSwitzerland\nPlacebo\nJoined\n\n\nFLAGSTONE\nPublished\n363\n25 countries\nPlacebo + standard-of-care NAI\nJoined\n\n\nCOMBO 1\nUnreported\n60\nUSA\nPlacebo + oseltamivir\nAwaiting reply\n\n\nMD Anderson\nOngoing\n60\nUSA\n–\nJoined\n\n\n\n\nParticipant numbers for ongoing trials are current or planned recruitment. Status as of December 2026."
+    "text": "Eligible trials\nEligible are randomised trials comparing baloxavir with usual care and/or placebo in people hospitalised with laboratory-confirmed influenza, regardless of publication status, including trials in which baloxavir is co-administered with an NAI. Searches of bibliographic databases and trial registries are updated every 6 months.\n\n\n\n\n\n\n\n\n\n\nTrial\nStatus\nParticipants\nRecruitment\nBAMSI\n\n\n\n\nRECOVERY\nRecruiting\n&gt; 1,000\n15 countries\nJoined\n\n\nREMAP-CAP\nRecruiting\n&gt; 500\n18 countries\nJoined\n\n\nINFLUENT\nRecruiting\n484\nSwitzerland\nJoined\n\n\nFLAGSTONE\nPublished\n363\n25 countries\nJoined\n\n\nMD Anderson\nOngoing\n60\nUSA\nJoined\n\n\nCOMBO 1\nUnreported\n60\nUSA\nAwaiting reply\n\n\n\n\nParticipant numbers for ongoing trials are current or planned recruitment. Status as of December 2026."
   },
   {
     "objectID": "Project.html#from-evidence-to-guidelines",
@@ -165,7 +74,7 @@
     "href": "News.html",
     "title": "News",
     "section": "",
-    "text": "December 2026\n\n\nMD Anderson trial joins BAMSI\n\n\nThe randomised trial of baloxavir at UT MD Anderson Cancer Center, Houston (led by Prof. Roy F Chemaly), has joined the BAMSI collaboration. Five of the six eligible trials are now part of BAMSI.\n\n\n\n\nDecember 2026\n\n\nThe BAMSI website goes online.\n\n\n\n\n16.09.2026\n\n\nBAMSI presented at ICTMC 2026, Birmingham\n\n\nAlain Amstutz presented the BAMSI prospective meta-analysis and study within a review at the International Clinical Trials Methodology Conference (ICTMC). Data-sharing agreements have been initiated with four trials, and the draft protocols and analysis plans for the PMA and SWAR are under development.\n\n\n\n\nMay 2026\n\n\nSix eligible trials identified\n\n\nOur systematic search identified six randomised trials of baloxavir in people hospitalised with influenza. Four of them (RECOVERY, REMAP-CAP, INFLUENT and FLAGSTONE), representing more than 97% of the randomised participants, have joined the BAMSI collaboration.\n\n\n\n\n\n\n Back to top"
+    "text": "December 2026\n\n\nThe BAMSI website goes online.\n\n\n\n\n16.09.2026\n\n\nBAMSI presented at ICTMC 2026, Birmingham\n\n\nAlain Amstutz presented the BAMSI prospective meta-analysis and study within a review at the International Clinical Trials Methodology Conference (ICTMC).\n\n\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "Team.html",
@@ -208,96 +117,5 @@
     "title": "The BAMSI collaboration",
     "section": "Policy and regulatory stakeholders",
     "text": "Policy and regulatory stakeholders\nKey stakeholders from a policymaker and regulatory perspective, involved in translating the findings and in the SWAR stakeholder workshop."
-  },
-  {
-    "objectID": "people/alain-amstutz/index.html",
-    "href": "people/alain-amstutz/index.html",
-    "title": "Alain Amstutz",
-    "section": "",
-    "text": "University Hospital Basel, Basel, SwitzerlandUniversity of Bristol, Bristol, UKOslo University Hospital, Oslo, Norway\n\n\nClinician-researcher with experience designing, delivering and analysing large international randomised trials and IPD meta-analyses in respiratory and infectious diseases. Member of the PROACT EU-Response methods team.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/bavon-omondi/index.html",
-    "href": "people/bavon-omondi/index.html",
-    "title": "Bavon Omondi",
-    "section": "",
-    "text": "UK\n\n\nPublic contributor with lived experience relevant to infectious illness and an interest in improving the transparency and impact of clinical research.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/david-fisher/index.html",
-    "href": "people/david-fisher/index.html",
-    "title": "David Fisher",
-    "section": "",
-    "text": "University College London, London, UK\n\n\nSenior statistician specialising in advanced meta-analysis methods, including treatment-covariate interactions and IPD meta-analysis. Member of the WHO REACT core team.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/irene-oldfather/index.html",
-    "href": "people/irene-oldfather/index.html",
-    "title": "Irene Oldfather",
-    "section": "",
-    "text": "UK\n\n\nPatient advocate with experience contributing to health research from a patient and public perspective.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/jonathan-sterne/index.html",
-    "href": "people/jonathan-sterne/index.html",
-    "title": "Jonathan Sterne",
-    "section": "",
-    "text": "University of Bristol, Bristol, UK\n\n\nProfessor of Medical Statistics and Epidemiology with extensive experience in evidence synthesis; methods lead for the WHO REACT team and associated prospective meta-analyses.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/kate-sturgeon/index.html",
-    "href": "people/kate-sturgeon/index.html",
-    "title": "Kate Sturgeon",
-    "section": "",
-    "text": "University College London, London, UK\n\n\nExperienced patient and public involvement and engagement (PPIE) practitioner, coordinating all BAMSI PPIE activities.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/leon-peto/index.html",
-    "href": "people/leon-peto/index.html",
-    "title": "Leon Peto",
-    "section": "",
-    "text": "Collaborating trialist, RECOVERY trial.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/nelson-lee/index.html",
-    "href": "people/nelson-lee/index.html",
-    "title": "Nelson Lee",
-    "section": "",
-    "text": "Collaborating trialist, FLAGSTONE trial.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/peter-godolphin/index.html",
-    "href": "people/peter-godolphin/index.html",
-    "title": "Peter Godolphin",
-    "section": "",
-    "text": "University College London, London, UK\n\n\nMethodologist and statistician with expertise in the conduct and coordination of large international prospective meta-analyses as part of the WHO REACT core team, IPD meta-analysis and subgroup analysis methods. Associate Convenor of the Cochrane Prospective Meta-analysis Methods Group.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/rebecca-ghosh/index.html",
-    "href": "people/rebecca-ghosh/index.html",
-    "title": "Rebecca Ghosh",
-    "section": "",
-    "text": "Medicines and Healthcare products Regulatory Agency (MHRA)\n\n\nRegulatory stakeholder for BAMSI.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/sarah-pett/index.html",
-    "href": "people/sarah-pett/index.html",
-    "title": "Sarah Pett",
-    "section": "",
-    "text": "University College London, London, UK\n\n\nProfessor of Infectious Diseases and Honorary Consultant in Infectious Diseases.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/srinivas-murthy/index.html",
-    "href": "people/srinivas-murthy/index.html",
-    "title": "Srinivas Murthy",
-    "section": "",
-    "text": "Collaborating trialist, REMAP-CAP (Influenza Domain). Member of the FLU-CORE core outcome set steering committee.\n\n← Back to the team\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "people/thomas-agoritsas/index.html",
-    "href": "people/thomas-agoritsas/index.html",
-    "title": "Thomas Agoritsas",
-    "section": "",
-    "text": "University of Geneva / MAGIC, Geneva, Switzerland\n\n\nProfessor of Internal Medicine; co-founder and Chair of the Board of the MAGIC Evidence Ecosystem Foundation; co-lead of the BMJ Rapid Recommendations and methods consultant for several WHO guidelines.\n\n← Back to the team\n\n\n\n Back to top"
   }
 ]

@@ -7,17 +7,17 @@
 
 <div class="people-grid<%= lead ? ' people-grid-lead' : '' %>">
   <% for (const item of items) { %>
-  <a class="person-card" href="<%- item.path %>">
+  <div class="person-card">
     <div class="person-body">
       <div class="person-name"><%= item.title %></div>
-      <% if (item.subtitle && !String(item.people_group).startsWith("trial-")) { %>
+      <% if (item.subtitle) { %>
       <div class="person-role"><%= item.subtitle %></div>
       <% } %>
       <% if (item.affiliation) { %>
       <div class="person-affil"><%= item.affiliation %></div>
       <% } %>
     </div>
-  </a>
+  </div>
   <% } %>
 </div>
 ```

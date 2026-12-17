@@ -5,7 +5,6 @@ project:
     - .nojekyll
   render:
     - "*.qmd"
-    - "people/**/*.qmd"
 
 website:
   title: "BAMSI"

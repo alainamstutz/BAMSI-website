@@ -117,14 +117,14 @@ influenza, regardless of publication status, including trials in which
 baloxavir is co-administered with an NAI. Searches of bibliographic
 databases and trial registries are updated every 6 months.
 
-| Trial         | Status     | Participants | Recruitment     | Comparator                        | BAMSI                                  |
-|---------------|------------|--------------|-----------------|-----------------------------------|----------------------------------------|
-| RECOVERY      | Recruiting | \> 1,000     | 15 countries    | Standard of care                  | [Joined]{.status-joined}               |
-| REMAP-CAP     | Recruiting | \> 500       | 18 countries    | No antiviral                      | [Joined]{.status-joined}               |
-| INFLUENT      | Recruiting | 484          | Switzerland     | Placebo                           | [Joined]{.status-joined}               |
-| FLAGSTONE     | Published  | 363          | 25 countries    | Placebo + standard-of-care NAI    | [Joined]{.status-joined}               |
-| COMBO 1       | Unreported | 60           | USA             | Placebo + oseltamivir             | [Awaiting reply]{.status-pending}      |
-| MD Anderson   | Ongoing    | 60           | USA             | –                                 | [Joined]{.status-joined}               |
+| Trial         | Status     | Participants | Recruitment     | BAMSI                                  |
+|---------------|------------|--------------|-----------------|----------------------------------------|
+| RECOVERY      | Recruiting | \> 1,000     | 15 countries    | [Joined]{.status-joined}               |
+| REMAP-CAP     | Recruiting | \> 500       | 18 countries    | [Joined]{.status-joined}               |
+| INFLUENT      | Recruiting | 484          | Switzerland     | [Joined]{.status-joined}               |
+| FLAGSTONE     | Published  | 363          | 25 countries    | [Joined]{.status-joined}               |
+| MD Anderson   | Ongoing    | 60           | USA             | [Joined]{.status-joined}               |
+| COMBO 1       | Unreported | 60           | USA             | [Awaiting reply]{.status-pending}      |
 
 ::: table-note
 Participant numbers for ongoing trials are current or planned

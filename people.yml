@@ -1,0 +1,143 @@
+# BAMSI team members, shown on the Team page.
+# people_group sets the section; order sets the position within it.
+# Groups: core-lead, core, ppie, trial-recovery, trial-remapcap, trial-influent, trial-flagstone, trial-mdanderson, advisory, stakeholder
+
+- title: "Peter Godolphin"
+  people_group: core-lead
+  order: 1
+  subtitle: "Co-lead · Methodology"
+  affiliation: "King's College London, London, UK"
+
+- title: "Alain Amstutz"
+  people_group: core-lead
+  order: 2
+  subtitle: "Co-lead · Clinical"
+  affiliation: "University Hospital Basel, Basel, Switzerland; University of Bristol, Bristol, UK; Oslo University Hospital, Oslo, Norway"
+
+- title: "Claire Vale"
+  people_group: core
+  order: 1
+  subtitle: "Systematic review & meta-analysis methods"
+  affiliation: "University College London, London, UK"
+
+- title: "David Fisher"
+  people_group: core
+  order: 2
+  subtitle: "Statistics & meta-analysis methods"
+  affiliation: "University College London, London, UK"
+
+- title: "Jayne Tierney"
+  people_group: core
+  order: 3
+  subtitle: "SWAR lead"
+  affiliation: "University College London, London, UK"
+
+- title: "Anna Lene Seidler"
+  people_group: core
+  order: 4
+  subtitle: "Prospective meta-analysis methods"
+  affiliation: "University of Rostock, Rostock, Germany"
+
+- title: "Kate Sturgeon"
+  people_group: core
+  order: 5
+  subtitle: "PPIE lead"
+  affiliation: "University College London, London, UK"
+
+- title: "Thomas Fürst"
+  people_group: core
+  order: 6
+  subtitle: "Information specialist"
+  affiliation: "University of Basel, Basel, Switzerland"
+
+- title: "Irene Oldfather"
+  people_group: ppie
+  order: 1
+  subtitle: "Patient advocate"
+  affiliation: "UK"
+
+- title: "Bavon Omondi"
+  people_group: ppie
+  order: 2
+  subtitle: "Public contributor"
+  affiliation: "UK"
+
+- title: "Stephan Schobinger"
+  people_group: ppie
+  order: 3
+  subtitle: "Public contributor"
+  affiliation: "Switzerland"
+
+- title: "Peter Horby"
+  people_group: trial-recovery
+  order: 1
+
+- title: "Natalie Staplin"
+  people_group: trial-recovery
+  order: 2
+
+- title: "Leon Peto"
+  people_group: trial-recovery
+  order: 3
+
+- title: "Srinivas Murthy"
+  people_group: trial-remapcap
+  order: 1
+
+- title: "Lennie Derde"
+  people_group: trial-remapcap
+  order: 2
+
+- title: "Pauline Vetter"
+  people_group: trial-influent
+  order: 1
+
+- title: "Nelson Lee"
+  people_group: trial-flagstone
+  order: 1
+
+- title: "Roy F Chemaly"
+  people_group: trial-mdanderson
+  order: 1
+
+- title: "Sarah Pett"
+  people_group: advisory
+  order: 1
+  subtitle: "Clinical advice · UK perspective"
+  affiliation: "University College London, London, UK"
+
+- title: "Karine Lacombe"
+  people_group: advisory
+  order: 2
+  subtitle: "Clinical advice · International perspective · Link to PROACT"
+  affiliation: "Sorbonne University / AP-HP, Paris, France"
+
+- title: "Gian Luca Di Tanna"
+  people_group: advisory
+  order: 3
+  subtitle: "Health economics"
+  affiliation: "University of Galway, Galway, Ireland"
+
+- title: "Thomas Agoritsas"
+  people_group: advisory
+  order: 4
+  subtitle: "Guidelines · Link to MAGIC / BMJ Rapid Recommendations"
+  affiliation: "University of Geneva / MAGIC, Geneva, Switzerland"
+
+- title: "Jonathan Sterne"
+  people_group: advisory
+  order: 5
+  subtitle: "Methodological advice"
+  affiliation: "University of Bristol, Bristol, UK"
+
+- title: "Shaun Rowark"
+  people_group: stakeholder
+  order: 1
+  subtitle: "NICE"
+  affiliation: "National Institute for Health and Care Excellence (NICE)"
+
+- title: "Rebecca Ghosh"
+  people_group: stakeholder
+  order: 2
+  subtitle: "MHRA"
+  affiliation: "Medicines and Healthcare products Regulatory Agency (MHRA)"

@@ -403,7 +403,7 @@ a.bamsi-link {
     }
 }
 
-a.person-card {
+.person-card {
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -415,10 +415,6 @@ a.person-card {
     color: $body-color !important;
     transition: box-shadow 0.25s ease, transform 0.25s ease;
 
-    &:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 2px 4px rgba(0,0,0,0.08), 0 8px 16px rgba(0,0,0,0.10);
-    }
 
     img {
         width: 100%;
@@ -487,6 +483,15 @@ a.person-card {
         font-size: 1.3rem;
     }
     p:last-child { margin-bottom: 0; }
+
+    img {
+        display: block;
+        width: 100%;
+        max-width: 760px;
+        height: auto;
+        border-radius: 8px;
+        margin-top: 0.6rem;
+    }
 }
 
 // Hover effect to highlight one, fade others (as on ADHD-HIV-PrEP)
@@ -503,16 +508,6 @@ a.person-card {
     z-index: 2;
 }
 
-/* =========================================================
-   Profile pages
-   ========================================================= */
-
-.profile-text {
-    text-align: center;
-    font-size: 17px;
-    max-width: 70ch;
-    margin: 0 auto;
-}
 
 // Trialists: trials side by side, compact horizontal cards
 .trial-grid {
@@ -526,7 +521,7 @@ a.person-card {
     gap: 0.6rem;
 }
 
-.trial-block a.person-card {
+.trial-block .person-card {
     flex-direction: row;
     align-items: center;
 
@@ -541,25 +536,25 @@ a.person-card {
 }
 
 // Text-only person cards (no photos)
-a.person-card {
+.person-card {
     border-top: 3px solid $teal;
 
     .person-body { padding: 0.9rem 1.05rem 1rem; }
     .person-name { font-size: 1.05rem; }
 }
 
-.people-grid-lead a.person-card {
+.people-grid-lead .person-card {
     border-top-width: 4px;
     .person-name { font-size: 1.15rem; }
 }
 
-#listing-ppie a.person-card                { border-top-color: $purple; }
-[id^="listing-trial-"] a.person-card       { border-top-color: $orange; }
-#listing-advisory a.person-card            { border-top-color: $blue; }
-#listing-stakeholder a.person-card         { border-top-color: $gray-600; }
+#listing-ppie .person-card                { border-top-color: $purple; }
+[id^="listing-trial-"] .person-card       { border-top-color: $orange; }
+#listing-advisory .person-card            { border-top-color: $blue; }
+#listing-stakeholder .person-card         { border-top-color: $gray-600; }
 
 .people-grid {
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
 }
 
-.trial-block a.person-card .person-body { padding: 0.65rem 0.9rem; }
+.trial-block .person-card .person-body { padding: 0.65rem 0.9rem; }
